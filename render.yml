@@ -1,0 +1,42 @@
+# render.yaml
+services:
+  - type: web
+    name: pg-nlp-sql
+    env: python
+    branch: main
+    plan: starter          # use "free" to test; "starter" is more stable
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
+    autoDeploy: true
+    disk:
+      name: vector-cache
+      mountPath: /var/vec
+      sizeGB: 1
+    envVars:
+      - key: DATABASE_URL
+        sync: false            # set in dashboard
+      - key: GEMINI_API_KEY
+        sync: false            # set in dashboard
+      - key: GENAI_BASE_URL
+        value: https://generativelanguage.googleapis.com/v1beta
+      - key: EMBED_CACHE
+        value: "1"
+      - key: EMBED_CACHE_DIR
+        value: /var/vec
+      - key: LOG_DIR
+        value: /var/log/app
+      - key: TOP_K
+        value: "3"
+      - key: RETRIEVAL_MULTIPLIER
+        value: "6"
+      - key: MMR_LAMBDA
+        value: "0.5"
+      - key: RANK_ALPHA
+        value: "0.7"
+      - key: RANK_BETA
+        value: "0.2"
+      - key: RANK_GAMMA
+        value: "0.1"
+      - key: EMBED_ON_STARTUP
+        value: "0"   # build index lazily or via /warmup

@@ -1,0 +1,373 @@
+{
+  "report": {
+    "n_total": 50,
+    "n_valid": 50,
+    "execution_accuracy": 0.0,
+    "avg_row_f1": 0.0,
+    "avg_cell_accuracy": 0.0,
+    "schema_match_rate": 0.0,
+    "latency_avg_sec": 8.211,
+    "latency_p95_sec": 13.787,
+    "latency_p99_sec": 15.573,
+    "wall_clock_sec": 110.98,
+    "concurrency": 4,
+    "qps": 0.8,
+    "statuses": {
+      "gold_sql_failed": 35,
+      "backend_error": 15
+    },
+    "uses_sqlglot": true
+  },
+  "details": [
+    {
+      "id": "q0004",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 8.875470638275146
+    },
+    {
+      "id": "q0028",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 32.240991988s.\"}",
+      "ex_correct": 0,
+      "latency_s": 2.1343696117401123
+    },
+    {
+      "id": "q0020",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 39.840831919s.\"}",
+      "ex_correct": 0,
+      "latency_s": 6.829576730728149
+    },
+    {
+      "id": "q0026",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 33.093800264s.\"}",
+      "ex_correct": 0,
+      "latency_s": 5.07802414894104
+    },
+    {
+      "id": "q0024",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 33.941248877s.\"}",
+      "ex_correct": 0,
+      "latency_s": 5.898153066635132
+    },
+    {
+      "id": "q0018",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 9.307915449142456
+    },
+    {
+      "id": "q0025",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 4.488000392913818
+    },
+    {
+      "id": "q0007",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 11.488626718521118
+    },
+    {
+      "id": "q0006",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 3.8372089862823486
+    },
+    {
+      "id": "q0019",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 3.923555850982666
+    },
+    {
+      "id": "q0023",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 37.319571566s.\"}",
+      "ex_correct": 0,
+      "latency_s": 2.945751905441284
+    },
+    {
+      "id": "q0030",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 28.804630816s.\"}",
+      "ex_correct": 0,
+      "latency_s": 4.286105155944824
+    },
+    {
+      "id": "q0009",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 15.573384284973145
+    },
+    {
+      "id": "q0008",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 6.609020233154297
+    },
+    {
+      "id": "q0010",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 7.665714979171753
+    },
+    {
+      "id": "q0021",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 38.170471494s.\"}",
+      "ex_correct": 0,
+      "latency_s": 7.600814580917358
+    },
+    {
+      "id": "q0011",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 11.379525184631348
+    },
+    {
+      "id": "q0001",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 2.9225120544433594
+    },
+    {
+      "id": "q0014",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 10.454355001449585
+    },
+    {
+      "id": "q0013",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 8.569751977920532
+    },
+    {
+      "id": "q0029",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 30.512962225s.\"}",
+      "ex_correct": 0,
+      "latency_s": 3.4285082817077637
+    },
+    {
+      "id": "q0016",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 7.691396236419678
+    },
+    {
+      "id": "q0003",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 2.847639322280884
+    },
+    {
+      "id": "q0017",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 45.772002753s.\"}",
+      "ex_correct": 0,
+      "latency_s": 6.829102516174316
+    },
+    {
+      "id": "q0012",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 13.917306184768677
+    },
+    {
+      "id": "q0015",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 46.674051864s.\"}",
+      "ex_correct": 0,
+      "latency_s": 11.040410995483398
+    },
+    {
+      "id": "q0022",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 38.995562444s.\"}",
+      "ex_correct": 0,
+      "latency_s": 3.8505043983459473
+    },
+    {
+      "id": "q0002",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 6.4222211837768555
+    },
+    {
+      "id": "q0031",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 29.653722089s.\"}",
+      "ex_correct": 0,
+      "latency_s": 2.5854392051696777
+    },
+    {
+      "id": "q0027",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 31.39324501s.\"}",
+      "ex_correct": 0,
+      "latency_s": 5.9282753467559814
+    },
+    {
+      "id": "q0005",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 16.97834610939026
+    },
+    {
+      "id": "q0032",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 5.616495370864868
+    },
+    {
+      "id": "q0034",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 6.321770191192627
+    },
+    {
+      "id": "q0033",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 9.704777240753174
+    },
+    {
+      "id": "q0035",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 10.495527267456055
+    },
+    {
+      "id": "q0037",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 7.342737436294556
+    },
+    {
+      "id": "q0036",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 12.415241479873657
+    },
+    {
+      "id": "q0038",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 10.212823152542114
+    },
+    {
+      "id": "q0040",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 8.059892177581787
+    },
+    {
+      "id": "q0039",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 13.52561330795288
+    },
+    {
+      "id": "q0041",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 10.971856117248535
+    },
+    {
+      "id": "q0043",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 8.175142526626587
+    },
+    {
+      "id": "q0042",
+      "status": "backend_error",
+      "error": "{\"detail\":\"(psycopg.errors.UndefinedTable) missing FROM-clause entry for table \\\"c\\\"\\nLINE 1: SELECT c.course_id, c.course_id FROM public.courseschedule A...\\n               ^\\n[SQL: SELECT c.course_id, c.course_id FROM public.courseschedule AS cs JOIN public.exam AS e ON cs.course_id = e.course_id GROUP BY c.course_id HAVING COUNT(DISTINCT cs.schedule_id) >= 1 AND COUNT(DISTINCT e.exam_id) >= 1;]\\n(Background on this error at: https://sqlalche.me/e/20/f405)\"}",
+      "ex_correct": 0,
+      "latency_s": 13.78710126876831
+    },
+    {
+      "id": "q0044",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 11.045350074768066
+    },
+    {
+      "id": "q0046",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 8.521700143814087
+    },
+    {
+      "id": "q0045",
+      "status": "backend_error",
+      "error": "{\"detail\":\"Gemini error: You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 15\\nPlease retry in 49.913920744s.\"}",
+      "ex_correct": 0,
+      "latency_s": 11.968528270721436
+    },
+    {
+      "id": "q0047",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 10.122726917266846
+    },
+    {
+      "id": "q0049",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 6.546046495437622
+    },
+    {
+      "id": "q0048",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 12.531087160110474
+    },
+    {
+      "id": "q0050",
+      "status": "gold_sql_failed",
+      "error": "(psycopg.OperationalError) connection failed: connection to server at \"127.0.0.1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\nMultiple connection attempts failed. All failures were:\n- host: 'localhost', port: 5432, hostaddr: '::1': connection failed: connection to server at \"::1\", port 5432 failed: FATAL:  password authentication failed for user \"<USER>\"\n- host: 'lo",
+      "ex_correct": 0,
+      "latency_s": 11.777716875076294
+    }
+  ]
+}

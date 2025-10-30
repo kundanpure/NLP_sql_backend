@@ -1,0 +1,460 @@
+{
+  "report": {
+    "n_total": 50,
+    "n_ok": 22,
+    "n_backend_error": 28,
+    "avg_metrics": {
+      "forgiving_exact": 0.0,
+      "select_f1": 0.4679,
+      "from_f1": 0.0,
+      "joins_f1": 0.2727,
+      "where_f1": 0.8182,
+      "group_f1": 0.5606
+    },
+    "macro_sql_f1": 0.4239,
+    "forgiving_exact_rate": 0.0,
+    "latency_avg_sec": 6.457
+  },
+  "details": [
+    {
+      "id": "q0012",
+      "status": "ok",
+      "latency_s": 5.278294563293457,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.5,
+        "from_f1": 0.0,
+        "joins_f1": 1.0,
+        "where_f1": 1.0,
+        "group_f1": 0.0,
+        "order_considered": true,
+        "limit_considered": false,
+        "order_match": false,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, GROUP BY mismatch, ORDER required but differs"
+      },
+      "pred_sql": "SELECT public.enrollment.year, COUNT(enrollment_id) FROM public.enrollment GROUP BY public.enrollment.year ORDER BY public.enrollment.year DESC;"
+    },
+    {
+      "id": "q0015",
+      "status": "ok",
+      "latency_s": 10.587286710739136,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.75,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.0,
+        "order_considered": false,
+        "limit_considered": true,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT public.classroom.classroom_id, public.classroom.building, public.classroom.room_number, COUNT(public.courseschedule.schedule_id) AS num_scheduled_classes FROM public.classroom LEFT JOIN public.courseschedule ON public.classroom.classroom_id = public.courseschedule.classroom_id GROUP BY public.classroom.classroom_id, public.classroom.building, public.classroom.room_number ORDER BY num_scheduled_classes DESC, public.classroom.building ASC, public.classroom.room_number ASC LIMIT 10;"
+    },
+    {
+      "id": "q0014",
+      "status": "ok",
+      "latency_s": 5.03812313079834,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.3333,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.0,
+        "order_considered": false,
+        "limit_considered": true,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT e.student_id, COUNT(e.course_id) FROM public.enrollment e GROUP BY e.student_id ORDER BY COUNT(e.course_id) DESC, e.student_id ASC LIMIT 10;"
+    },
+    {
+      "id": "q0010",
+      "status": "ok",
+      "latency_s": 5.259889602661133,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.5714,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch"
+      },
+      "pred_sql": "SELECT p.first_name, p.last_name, COUNT(c.course_id) FROM public.professor AS p LEFT JOIN public.course AS c ON p.professor_id = c.professor_id GROUP BY p.professor_id, p.first_name, p.last_name ORDER BY COUNT(c.course_id) DESC, p.first_name ASC;"
+    },
+    {
+      "id": "q0021",
+      "status": "ok",
+      "latency_s": 3.715688705444336,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 1.0,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 0.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "FROM mismatch, JOIN mismatch, WHERE mismatch"
+      },
+      "pred_sql": "SELECT s.student_id, s.first_name, s.last_name FROM public.student AS s LEFT JOIN public.exam AS e ON s.student_id = e.course_id WHERE e.exam_id IS NULL;"
+    },
+    {
+      "id": "q0006",
+      "status": "ok",
+      "latency_s": 7.2535741329193115,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.0,
+        "from_f1": 0.0,
+        "joins_f1": 1.0,
+        "where_f1": 1.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch"
+      },
+      "pred_sql": "SELECT count(student_id) FROM public.student WHERE advisor_id IS NOT NULL;"
+    },
+    {
+      "id": "q0009",
+      "status": "ok",
+      "latency_s": 10.419666528701782,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.6667,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.0,
+        "order_considered": false,
+        "limit_considered": true,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT public.course.course_id, public.course.course_name, COUNT(public.enrollment.enrollment_id) AS enrollment_count FROM public.course LEFT JOIN public.enrollment ON public.course.course_id = public.enrollment.course_id GROUP BY public.course.course_id, public.course.course_name ORDER BY COUNT(public.enrollment.enrollment_id) DESC, public.course.course_name ASC LIMIT 10;"
+    },
+    {
+      "id": "q0030",
+      "status": "ok",
+      "latency_s": 3.161062717437744,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 1.0,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 0.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "FROM mismatch, JOIN mismatch, WHERE mismatch"
+      },
+      "pred_sql": "SELECT s.student_id, s.first_name, s.last_name FROM public.student AS s LEFT JOIN public.hostelallotment AS h ON s.student_id = h.student_id WHERE h.student_id IS NULL;"
+    },
+    {
+      "id": "q0029",
+      "status": "ok",
+      "latency_s": 7.132978677749634,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.6,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT\n  public.hostel.hostel_id,\n  public.hostel.hostel_name,\n  public.hostel.capacity,\n  COUNT(public.hostelallotment.student_id) AS allocated_count,\n  CAST(COUNT(public.hostelallotment.student_id) AS DECIMAL) / public.hostel.capacity AS occupancy_rate\nFROM public.hostel\nLEFT JOIN public.hostelallotment\n  ON public.hostel.hostel_id = public.hostelallotment.hostel_id\nGROUP BY\n  public.hostel.hostel_id,\n  public.hostel.hostel_name,\n  public.hostel.capacity\nORDER BY\n  public.hostel.hostel_name;"
+    },
+    {
+      "id": "q0003",
+      "status": "ok",
+      "latency_s": 3.936023235321045,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.0,
+        "from_f1": 0.0,
+        "joins_f1": 1.0,
+        "where_f1": 1.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch"
+      },
+      "pred_sql": "SELECT count(student_id) FROM public.student;"
+    },
+    {
+      "id": "q0004",
+      "status": "ok",
+      "latency_s": 4.839329719543457,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.0,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.0,
+        "order_considered": false,
+        "limit_considered": true,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT d.dept_id, COUNT(s.student_id) FROM public.department AS d LEFT JOIN public.student AS s ON d.dept_id = s.dept_id GROUP BY d.dept_id ORDER BY COUNT(s.student_id) DESC;"
+    },
+    {
+      "id": "q0011",
+      "status": "ok",
+      "latency_s": 10.399998664855957,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.4,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.6667,
+        "order_considered": false,
+        "limit_considered": true,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT d.dept_id, d.dept_name, AVG(c.credits) AS avg_credits FROM public.department AS d LEFT JOIN public.course AS c ON d.dept_id = c.dept_id GROUP BY d.dept_id, d.dept_name ORDER BY avg_credits DESC;"
+    },
+    {
+      "id": "q0001",
+      "status": "ok",
+      "latency_s": 2.7126057147979736,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.0,
+        "from_f1": 0.0,
+        "joins_f1": 1.0,
+        "where_f1": 1.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch"
+      },
+      "pred_sql": "SELECT count(*) FROM public.department;"
+    },
+    {
+      "id": "q0002",
+      "status": "ok",
+      "latency_s": 3.3650619983673096,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 1.0,
+        "from_f1": 0.0,
+        "joins_f1": 1.0,
+        "where_f1": 1.0,
+        "group_f1": 1.0,
+        "order_considered": true,
+        "limit_considered": true,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "FROM mismatch"
+      },
+      "pred_sql": "SELECT dept_id, dept_name FROM public.department ORDER BY dept_name ASC LIMIT 5;"
+    },
+    {
+      "id": "q0016",
+      "status": "ok",
+      "latency_s": 5.205152273178101,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.5714,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 0.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, WHERE mismatch"
+      },
+      "pred_sql": "SELECT T1.course_id, T1.course_name FROM public.course AS T1 JOIN public.courseschedule AS T2 ON T1.course_id = T2.course_id WHERE T2.day_of_week = 'Monday';"
+    },
+    {
+      "id": "q0005",
+      "status": "ok",
+      "latency_s": 6.213868856430054,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.5,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": true,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch"
+      },
+      "pred_sql": "SELECT d.dept_name, COUNT(p.professor_id) FROM public.department AS d LEFT JOIN public.professor AS p ON d.dept_id = p.dept_id GROUP BY d.dept_name ORDER BY COUNT(p.professor_id) DESC, d.dept_name ASC;"
+    },
+    {
+      "id": "q0018",
+      "status": "ok",
+      "latency_s": 7.926106214523315,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.6667,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch"
+      },
+      "pred_sql": "SELECT c.course_id, c.course_name, MAX(e.exam_date) FROM public.course AS c JOIN public.exam AS e ON c.course_id = e.course_id GROUP BY c.course_id, c.course_name ORDER BY c.course_name;"
+    },
+    {
+      "id": "q0007",
+      "status": "ok",
+      "latency_s": 8.047113418579102,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.6,
+        "from_f1": 0.0,
+        "joins_f1": 1.0,
+        "where_f1": 1.0,
+        "group_f1": 1.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch"
+      },
+      "pred_sql": "SELECT student_id, first_name, last_name, dob, gender, dept_id, advisor_id FROM public.student WHERE advisor_id IS NULL;"
+    },
+    {
+      "id": "q0022",
+      "status": "ok",
+      "latency_s": 5.517972707748413,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.0,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT public.librarybook.dept_id, COUNT(public.librarybook.book_id) FROM public.librarybook GROUP BY public.librarybook.dept_id;"
+    },
+    {
+      "id": "q0017",
+      "status": "ok",
+      "latency_s": 8.081820249557495,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.4,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT public.exam.course_id, COUNT(public.exam.exam_id) FROM public.exam GROUP BY public.exam.course_id;"
+    },
+    {
+      "id": "q0013",
+      "status": "ok",
+      "latency_s": 10.13237714767456,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.3333,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 0.0,
+        "group_f1": 0.0,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, WHERE mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT e.course_id, COUNT(e.enrollment_id) FROM public.enrollment AS e WHERE e.year = EXTRACT(YEAR FROM NOW()) GROUP BY e.course_id;"
+    },
+    {
+      "id": "q0008",
+      "status": "ok",
+      "latency_s": 7.826668739318848,
+      "metrics": {
+        "parse_ok": 1.0,
+        "forgiving_exact": 0.0,
+        "select_f1": 0.4,
+        "from_f1": 0.0,
+        "joins_f1": 0.0,
+        "where_f1": 1.0,
+        "group_f1": 0.6667,
+        "order_considered": false,
+        "limit_considered": false,
+        "order_match": true,
+        "limit_match": true,
+        "reason": "SELECT mismatch, FROM mismatch, JOIN mismatch, GROUP BY mismatch"
+      },
+      "pred_sql": "SELECT d.dept_id, d.dept_name, COUNT(c.course_id) FROM public.department AS d LEFT JOIN public.course AS c ON d.dept_id = c.dept_id GROUP BY d.dept_id, d.dept_name ORDER BY COUNT(c.course_id) DESC, d.dept_name ASC;"
+    }
+  ]
+}
